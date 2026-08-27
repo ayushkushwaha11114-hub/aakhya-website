@@ -1,0 +1,1874 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Aakhya ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    color:#fff;
+    background:
+        radial-gradient(circle at 10% 10%,#542743,transparent 30%),
+        radial-gradient(circle at 90% 15%,#3d2852,transparent 30%),
+        #120d13;
+    overflow-x:hidden;
+}
+
+button{
+    border:0;
+    cursor:pointer;
+    font-family:inherit;
+}
+
+.hidden{
+    display:none!important;
+}
+
+.label{
+    color:#e884b8;
+    font-size:11px;
+    font-weight:bold;
+    letter-spacing:4px;
+    margin-bottom:18px;
+}
+
+.pink-btn{
+    padding:15px 28px;
+    border-radius:50px;
+    color:white;
+    font-weight:bold;
+    background:linear-gradient(135deg,#df599f,#9869d2);
+    box-shadow:0 12px 35px #d95a9d55;
+    transition:.3s;
+}
+
+.pink-btn:hover{
+    transform:translateY(-4px) scale(1.03);
+}
+
+
+/* OPENING */
+
+.opening{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:25px;
+    background:
+        radial-gradient(circle at center,#4b2843,#120d13 65%);
+}
+
+.top-emojis{
+    font-size:25px;
+    letter-spacing:8px;
+    margin-bottom:30px;
+    animation:float 3s infinite ease-in-out;
+}
+
+.open-face{
+    width:135px;
+    height:135px;
+    border-radius:50%;
+    background:#2b1a28;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:78px;
+    margin-bottom:25px;
+    box-shadow:0 20px 70px #0008;
+}
+
+.opening h1{
+    font-family:Georgia,serif;
+    font-size:clamp(65px,13vw,120px);
+    color:#ed89bb;
+    margin-bottom:20px;
+}
+
+.opening p{
+    color:#bdacb8;
+    line-height:1.8;
+    font-size:17px;
+    margin-bottom:28px;
+}
+
+.opening small{
+    color:#8e7e8b;
+    margin-top:15px;
+}
+
+
+/* HERO */
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:50px 20px;
+}
+
+.hero-rakhi{
+    font-size:90px;
+    margin-bottom:25px;
+    animation:float 3s infinite ease-in-out;
+}
+
+.hero h2{
+    font-family:Georgia,serif;
+    font-size:clamp(55px,9vw,100px);
+    margin-bottom:25px;
+}
+
+.hero h2 span,
+.intro span,
+.section-title span,
+.heart-section span,
+.final-section span{
+    color:#e47db4;
+}
+
+.hero p,
+.intro p,
+.section-title p,
+.heart-section p,
+.final-section p{
+    color:#ad9eaa;
+    line-height:1.8;
+}
+
+
+/* INTRO */
+
+.intro{
+    max-width:850px;
+    margin:auto;
+    padding:110px 25px;
+    text-align:center;
+}
+
+.intro h2{
+    font-family:Georgia,serif;
+    font-size:clamp(38px,6vw,65px);
+    line-height:1.2;
+    margin-bottom:25px;
+}
+
+
+/* MOMENTS */
+
+.moments{
+    max-width:1200px;
+    margin:auto;
+    padding:80px 22px 120px;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:55px;
+}
+
+.section-title h2{
+    font-family:Georgia,serif;
+    font-size:clamp(38px,6vw,65px);
+    line-height:1.2;
+    margin-bottom:20px;
+}
+
+
+/* CARDS */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.card{
+    overflow:hidden;
+    border-radius:28px;
+    background:#211820;
+    border:1px solid #4b3547;
+    cursor:pointer;
+    transition:.35s;
+    box-shadow:0 15px 45px #0006;
+}
+
+.card:hover{
+    transform:translateY(-9px);
+    border-color:#b86d9b;
+    box-shadow:0 25px 65px #0009;
+}
+
+.emoji-area{
+    height:280px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    overflow:hidden;
+    position:relative;
+}
+
+.cute{
+    background:radial-gradient(circle,#54334c,#291a27);
+}
+
+.angry{
+    background:radial-gradient(circle,#5b3037,#2a171c);
+}
+
+.funny{
+    background:radial-gradient(circle,#463457,#211a2b);
+}
+
+.food{
+    background:radial-gradient(circle,#5a3a2d,#291d19);
+}
+
+.phone{
+    background:radial-gradient(circle,#344257,#1a222d);
+}
+
+.rakhi{
+    background:radial-gradient(circle,#56344c,#291a27);
+}
+
+.big-emoji{
+    font-size:120px;
+    line-height:1;
+    filter:drop-shadow(0 15px 20px #0007);
+    transition:.4s;
+}
+
+.card:hover .big-emoji{
+    transform:scale(1.17) rotate(-5deg);
+}
+
+.mini{
+    margin-top:25px;
+    font-size:21px;
+    letter-spacing:7px;
+}
+
+.card-body{
+    padding:25px;
+}
+
+.tag{
+    display:inline-block;
+    padding:7px 11px;
+    border-radius:20px;
+    background:#392432;
+    color:#df79b1;
+    font-size:9px;
+    letter-spacing:2px;
+    font-weight:bold;
+    margin-bottom:14px;
+}
+
+.card-body h3{
+    font-family:Georgia,serif;
+    font-size:25px;
+    color:#f0dce8;
+    margin-bottom:12px;
+}
+
+.card-body p{
+    color:#a99aa5;
+    font-size:14px;
+    line-height:1.7;
+    min-height:48px;
+    margin-bottom:20px;
+}
+
+.card-body b{
+    color:#df79b1;
+}
+
+
+/* HEART */
+
+.heart-section{
+    text-align:center;
+    padding:130px 25px;
+}
+
+.heart{
+    width:100px;
+    height:100px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:0 auto 25px;
+    border-radius:50%;
+    background:#30202b;
+    font-size:58px;
+    animation:heartbeat 1.7s infinite;
+}
+
+.heart-section h2{
+    font-family:Georgia,serif;
+    font-size:clamp(38px,6vw,65px);
+    line-height:1.2;
+    margin-bottom:25px;
+}
+
+
+/* FINAL */
+
+.final-section{
+    text-align:center;
+    padding:130px 25px;
+    background:
+        radial-gradient(circle at 20% 20%,#48283f,transparent 35%),
+        radial-gradient(circle at 80% 80%,#34274b,transparent 35%),
+        #21151f;
+}
+
+.final-emoji{
+    font-size:80px;
+    margin-bottom:20px;
+}
+
+.final-section h2{
+    font-family:Georgia,serif;
+    font-size:clamp(40px,6vw,65px);
+    line-height:1.2;
+    margin-bottom:25px;
+}
+
+.final-section p{
+    margin-bottom:30px;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    color:#796e77;
+    font-size:12px;
+}
+
+
+/* MODAL */
+
+.modal{
+    position:fixed;
+    inset:0;
+    z-index:9999;
+    display:none;
+    align-items:center;
+    justify-content:center;
+    padding:15px;
+    background:#080508e8;
+    backdrop-filter:blur(15px);
+}
+
+.modal.active{
+    display:flex;
+}
+
+.modal-box{
+    width:min(760px,95vw);
+    max-height:94vh;
+    overflow-y:auto;
+    position:relative;
+    text-align:center;
+    padding:30px;
+    border-radius:30px;
+    background:linear-gradient(145deg,#171217,#281a23);
+    border:1px solid #543b4e;
+    box-shadow:0 30px 100px #000b;
+    animation:popup .4s ease;
+}
+
+.close{
+    position:absolute;
+    right:15px;
+    top:15px;
+    width:42px;
+    height:42px;
+    border-radius:50%;
+    background:#35222f;
+    color:#e77fb4;
+    font-size:28px;
+    z-index:20;
+}
+
+.modal-emoji{
+    font-size:75px;
+    margin-bottom:10px;
+}
+
+.modal-box h2{
+    font-family:Georgia,serif;
+    color:#e184b6;
+    font-size:clamp(30px,5vw,48px);
+    margin-bottom:14px;
+}
+
+.modal-box > p{
+    color:#ad9da9;
+    line-height:1.7;
+    margin-bottom:22px;
+}
+
+
+/* MEDIA */
+
+.media{
+    width:100%;
+    min-height:250px;
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    overflow:hidden;
+    border-radius:23px;
+    background:#201720;
+    border:4px solid #ffffff99;
+}
+
+#modalImage{
+    position:relative;
+    z-index:2;
+    display:none;
+    width:auto;
+    max-width:100%;
+    max-height:60vh;
+    object-fit:contain;
+    border-radius:17px;
+}
+
+#modalVideo{
+    position:relative;
+    z-index:2;
+    display:none;
+    width:auto;
+    max-width:100%;
+    max-height:60vh;
+    border-radius:17px;
+    background:#000;
+}
+
+.loading{
+    position:absolute;
+    z-index:3;
+    text-align:center;
+    font-size:75px;
+}
+
+
+/* EMOJI RAIN */
+
+.rain{
+    position:fixed;
+    top:-80px;
+    z-index:20000;
+    pointer-events:none;
+    font-size:var(--size);
+    animation:fall var(--duration) linear forwards;
+}
+
+
+/* FINAL POPUP */
+
+.final-box{
+    width:min(560px,94vw);
+    text-align:center;
+    padding:45px 30px;
+    border-radius:30px;
+    background:linear-gradient(145deg,#171217,#281a23);
+    border:1px solid #543b4e;
+    box-shadow:0 30px 100px #000b;
+    animation:popup .4s ease;
+}
+
+.final-heart{
+    font-size:85px;
+    animation:heartbeat 1.7s infinite;
+}
+
+.final-box h2{
+    font-family:Georgia,serif;
+    color:#e184b6;
+    font-size:38px;
+    margin:15px 0;
+}
+
+.final-box p{
+    color:#ad9da9;
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+.final-box h3{
+    color:#e184b6;
+    margin:20px 0;
+}
+
+
+/* ANIMATION */
+
+@keyframes float{
+    50%{
+        transform:translateY(-12px);
+    }
+}
+
+@keyframes heartbeat{
+    50%{
+        transform:scale(1.12);
+    }
+}
+
+@keyframes popup{
+    from{
+        opacity:0;
+        transform:scale(.85) translateY(25px);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1) translateY(0);
+    }
+}
+
+@keyframes fall{
+    0%{
+        transform:translateY(-80px) rotate(0);
+        opacity:0;
+    }
+
+    10%{
+        opacity:1;
+    }
+
+    100%{
+        transform:translateY(110vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+@keyframes shake{
+    0%,100%{transform:translateX(0)}
+    25%{transform:translateX(-12px)}
+    50%{transform:translateX(12px)}
+    75%{transform:translateX(-7px)}
+}
+
+
+/* MOBILE */
+
+@media(max-width:850px){
+
+    .cards{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+@media(max-width:600px){
+
+    .cards{
+        grid-template-columns:1fr;
+    }
+
+    .emoji-area{
+        height:260px;
+    }
+
+    .big-emoji{
+        font-size:100px;
+    }
+
+    .modal-box{
+        width:96vw;
+        padding:25px 15px;
+    }
+
+    .media{
+        min-height:190px;
+    }
+
+    #modalImage,
+    #modalVideo{
+        width:100%;
+        max-height:58vh;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+
+<!-- ================= OPENING ================= -->
+
+<section class="opening" id="opening">
+
+    <div class="top-emojis">
+        🌸 ✨ 💗 🎀 ✨ 🌸
+    </div>
+
+    <div class="open-face">
+        🥰
+    </div>
+
+    <div class="label">
+        A LITTLE SURPRISE FOR
+    </div>
+
+    <h1>Aakhya</h1>
+
+    <p>
+        Meri pyari si, funny si,<br>
+        thodi gusse wali behen ❤️
+    </p>
+
+    <button class="pink-btn" onclick="openWebsite()">
+        Open Your Surprise 💗
+    </button>
+
+    <small>
+        🎵 Sound on kar lena
+    </small>
+
+</section>
+
+
+<!-- ================= WEBSITE ================= -->
+
+<main id="website" class="hidden">
+
+
+<section class="hero">
+
+    <div class="hero-rakhi">
+        🎀
+    </div>
+
+    <div class="label">
+        RAKSHA BANDHAN SPECIAL
+    </div>
+
+    <h2>
+        For <span>Aakhya</span> ❤️
+    </h2>
+
+    <p>
+        Door rehti hai...<br>
+        par dil ke bahut paas hai.
+    </p>
+
+    <br>
+
+    <button class="pink-btn" onclick="goMoments()">
+        Aakhya Ki Duniya ✨
+    </button>
+
+</section>
+
+
+<section class="intro">
+
+    <div class="label">
+        DEAR AAKHYA
+    </div>
+
+    <h2>
+        Ek chhoti si website<br>
+        <span>ek bahut special behen ke liye.</span>
+    </h2>
+
+    <p>
+        Tu door zaroor rehti hai,
+        lekin apnapan kabhi door nahi hota. ❤️
+    </p>
+
+</section>
+
+
+<!-- ================= MOMENTS ================= -->
+
+<section class="moments" id="moments">
+
+    <div class="section-title">
+
+        <div class="label">
+            AAKHYA'S WORLD
+        </div>
+
+        <h2>
+            Aakhya ke <span>famous modes</span> 😂
+        </h2>
+
+        <p>
+            Emoji par click kar...
+            asli surprise popup mein hai 👀
+        </p>
+
+    </div>
+
+
+    <div class="cards">
+
+
+        <!-- CUTE -->
+
+        <div class="card" onclick="openMoment('cute')">
+
+            <div class="emoji-area cute">
+
+                <div class="big-emoji">
+                    🥰
+                </div>
+
+                <div class="mini">
+                    🌸 💗 ✨
+                </div>
+
+            </div>
+
+            <div class="card-body">
+
+                <div class="tag">
+                    CUTIE MODE
+                </div>
+
+                <h3>
+                    Hamari Pyari Aakhya ❤️
+                </h3>
+
+                <p>
+                    Harkatein funny hain,
+                    par dil bahut pyara hai.
+                </p>
+
+                <b>
+                    Click karo 👀 →
+                </b>
+
+            </div>
+
+        </div>
+
+
+        <!-- ANGRY -->
+
+        <div class="card" onclick="openMoment('angry')">
+
+            <div class="emoji-area angry">
+
+                <div class="big-emoji">
+                    😡
+                </div>
+
+                <div class="mini">
+                    💢 😤 🔥
+                </div>
+
+            </div>
+
+            <div class="card-body">
+
+                <div class="tag">
+                    RED MODE
+                </div>
+
+                <h3>
+                    Aakhya Ka Gussa 😤
+                </h3>
+
+                <p>
+                    Chhoti si baat...
+                    aur madam ka face red.
+                </p>
+
+                <b>
+                    Gussa Dekho 😭 →
+                </b>
+
+            </div>
+
+        </div>
+
+
+        <!-- FUNNY -->
+
+        <div class="card" onclick="openMoment('funny')">
+
+            <div class="emoji-area funny">
+
+                <div class="big-emoji">
+                    🤪
+                </div>
+
+                <div class="mini">
+                    😂 🤣 ✨
+                </div>
+
+            </div>
+
+            <div class="card-body">
+
+                <div class="tag">
+                    PAGAL MODE
+                </div>
+
+                <h3>
+                    Aakhya Ki Harkatein 😂
+                </h3>
+
+                <p>
+                    Funny harkatein aur
+                    unlimited masti.
+                </p>
+
+                <b>
+                    Asli Roop 👀 →
+                </b>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOD -->
+
+        <div class="card" onclick="openMoment('food')">
+
+            <div class="emoji-area food">
+
+                <div class="big-emoji">
+                    🍜
+                </div>
+
+                <div class="mini">
+                    🥟 🍜 😋
+                </div>
+
+            </div>
+
+            <div class="card-body">
+
+                <div class="tag">
+                    FOOD MODE
+                </div>
+
+                <h3>
+                    Aakhya ♥ Fast Food
+                </h3>
+
+                <p>
+                    Maggi, Chowmein aur
+                    Momos... favourite list.
+                </p>
+
+                <b>
+                    Food Mode 🍜 →
+                </b>
+
+            </div>
+
+        </div>
+
+
+        <!-- PHONE -->
+
+        <div class="card" onclick="openMoment('phone')">
+
+            <div class="emoji-area phone">
+
+                <div class="big-emoji">
+                    📱
+                </div>
+
+                <div class="mini">
+                    💬 😂 ✨
+                </div>
+
+            </div>
+
+            <div class="card-body">
+
+                <div class="tag">
+                    PHONE MODE
+                </div>
+
+                <h3>
+                    Aakhya & Her Phone 📱
+                </h3>
+
+                <p>
+                    Phone haath mein ho toh
+                    duniya optional.
+                </p>
+
+                <b>
+                    Phone Queen 👑 →
+                </b>
+
+            </div>
+
+        </div>
+
+
+        <!-- TOGETHER -->
+
+        <div class="card" onclick="openMoment('together')">
+
+            <div class="emoji-area rakhi">
+
+                <div class="big-emoji">
+                    🎀
+                </div>
+
+                <div class="mini">
+                    🌸 ❤️ ✨
+                </div>
+
+            </div>
+
+            <div class="card-body">
+
+                <div class="tag">
+                    SPECIAL MOMENT
+                </div>
+
+                <h3>
+                    Hum Dono ❤️
+                </h3>
+
+                <p>
+                    Door hai toh kya hua...
+                    ye moment hamesha special hai.
+                </p>
+
+                <b>
+                    Our Memory 📸 →
+                </b>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- ================= HEART ================= -->
+
+<section class="heart-section">
+
+    <div class="heart">
+        ❤️
+    </div>
+
+    <div class="label">
+        ONE SERIOUS THING
+    </div>
+
+    <h2>
+        Harkatein chahe<br>
+        <span>kitni bhi funny ho...</span>
+    </h2>
+
+    <p>
+        Aakhya hamesha special rahegi. ❤️
+    </p>
+
+</section>
+
+
+<!-- ================= FINAL ================= -->
+
+<section class="final-section">
+
+    <div class="final-emoji">
+        🎀
+    </div>
+
+    <div class="label">
+        RAKSHA BANDHAN
+    </div>
+
+    <h2>
+        Happy Raksha Bandhan<br>
+        <span>Aakhya ❤️</span>
+    </h2>
+
+    <p>
+        Gussa karna, funny harkatein karna,
+        Momos khana, phone chalana...
+        <br><br>
+        bas hamesha khush rehna. 🥰
+    </p>
+
+    <button class="pink-btn" onclick="finalSurprise()">
+        🎁 One Last Surprise
+    </button>
+
+</section>
+
+
+<footer>
+    Made specially for Aakhya · With ❤️
+</footer>
+
+</main>
+
+
+<!-- ================= MOMENT MODAL ================= -->
+
+<div class="modal" id="momentModal">
+
+    <div class="modal-box" id="modalBox">
+
+        <button class="close" onclick="closeMoment()">
+            ×
+        </button>
+
+        <div class="modal-emoji" id="modalEmoji">
+            🥰
+        </div>
+
+        <div class="label">
+            AAKHYA MOMENT
+        </div>
+
+        <h2 id="modalTitle"></h2>
+
+        <p id="modalText"></p>
+
+        <div class="media">
+
+            <div class="loading" id="loading">
+                🥰
+            </div>
+
+            <img id="modalImage" alt="Aakhya">
+
+            <video
+                id="modalVideo"
+                controls
+                playsinline
+                loop>
+            </video>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ================= FINAL MODAL ================= -->
+
+<div class="modal" id="finalModal">
+
+    <div class="final-box">
+
+        <div class="final-heart">
+            ❤️
+        </div>
+
+        <div class="label">
+            JUST FOR AAKHYA
+        </div>
+
+        <h2>
+            Ek baat yaad rakhna...
+        </h2>
+
+        <p>
+            Chahe kitni bhi door ho,
+            tu hamesha apni hi rahegi. ❤️
+        </p>
+
+        <h3>
+            Happy Raksha Bandhan 🎀
+        </h3>
+
+        <button
+            class="pink-btn"
+            onclick="closeFinal()">
+
+            ❤️ Close
+
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ================= AUDIO ================= -->
+
+<audio id="mainSong"
+    src="./audio/sister-song.mp3">
+</audio>
+
+<audio id="cuteSound"
+    src="./audio/cute.mp3">
+</audio>
+
+<audio id="angrySound"
+    src="./audio/angry.mp3">
+</audio>
+
+<audio id="funnySound"
+    src="./audio/funny.mp3">
+</audio>
+
+<audio id="foodSound"
+    src="./audio/food.mp3">
+</audio>
+
+<audio id="phoneSound"
+    src="./audio/phone.mp3">
+</audio>
+
+<audio id="togetherSound"
+    src="./audio/together.mp3">
+</audio>
+
+
+<script>
+
+/* =====================================================
+   MOMENTS
+===================================================== */
+
+const moments = {
+
+    cute:{
+        emoji:"🥰",
+        title:"Our Pyari Aakhya ❤️",
+        text:"Harkatein chahe kitni bhi funny ho, Aakhya ka dil bahut pyara hai. 🥰",
+        file:"aakhya.jpg",
+        type:"image",
+        sound:"cuteSound",
+        rain:["🌸","🌷","💗","❤️","✨"]
+    },
+
+    angry:{
+        emoji:"😡",
+        title:"Aakhya Ka Gussa 😤",
+        text:"Chhoti si baat... aur madam ka face red mode mein. 😂",
+        file:"gussa.jpg",
+        type:"image",
+        sound:"angrySound",
+        rain:["😡","😤","💢","🔥"]
+    },
+
+    funny:{
+        emoji:"🤪",
+        title:"Aakhya Ki Harkatein 😂",
+        text:"Seedhi-saadhi hai... bas harkatein thodi funny hain. 🤣",
+        file:"funny.jpg",
+        type:"image",
+        sound:"funnySound",
+        rain:["😂","🤣","🤪","✨"]
+    },
+
+    food:{
+        emoji:"🍜",
+        title:"Aakhya ♥ Fast Food",
+        text:"Maggi, Chowmein aur Momos... bas naam sunte hi mood good. 😂",
+        file:"momos.jpg.mp4",
+        type:"video",
+        sound:"foodSound",
+        rain:["🥟","🍜","🍕","😋","✨"]
+    },
+
+    phone:{
+        emoji:"📱",
+        title:"Aakhya — Phone Queen 👑",
+        text:"Phone haath mein ho toh duniya se connection optional. 😂",
+        file:"phone.jpg",
+        type:"image",
+        sound:"phoneSound",
+        rain:["📱","💬","😂","✨"]
+    },
+
+    together:{
+        emoji:"🎀",
+        title:"Hum Dono ❤️",
+        text:"Door rehte hain, lekin apnapan kabhi door nahi hota. Ye photo hamesha special rahegi. 🥰",
+        file:"together.jpg",
+        type:"image",
+        sound:"togetherSound",
+        rain:["🎀","🌸","❤️","✨","🌷"]
+    }
+
+};
+
+
+/* =====================================================
+   OPEN WEBSITE
+===================================================== */
+
+function openWebsite(){
+
+    const opening =
+        document.getElementById("opening");
+
+    const website =
+        document.getElementById("website");
+
+    const mainSong =
+        document.getElementById("mainSong");
+
+
+    if(mainSong){
+
+        mainSong.currentTime=0;
+
+        mainSong.volume=1;
+
+        mainSong.play().catch(function(error){
+
+            console.log("Main song:",error);
+
+        });
+
+    }
+
+
+    opening.style.transition="opacity .6s";
+
+    opening.style.opacity="0";
+
+
+    setTimeout(function(){
+
+        opening.style.display="none";
+
+        website.classList.remove("hidden");
+
+    },600);
+
+}
+
+
+/* =====================================================
+   OPEN MOMENT
+===================================================== */
+
+function openMoment(type){
+
+    const data =
+        moments[type];
+
+    if(!data){
+
+        console.error(
+            "Moment nahi mila:",
+            type
+        );
+
+        return;
+
+    }
+
+
+    const modal =
+        document.getElementById("momentModal");
+
+    const box =
+        document.getElementById("modalBox");
+
+    const emoji =
+        document.getElementById("modalEmoji");
+
+    const title =
+        document.getElementById("modalTitle");
+
+    const text =
+        document.getElementById("modalText");
+
+    const image =
+        document.getElementById("modalImage");
+
+    const video =
+        document.getElementById("modalVideo");
+
+    const loading =
+        document.getElementById("loading");
+
+
+    /* TEXT */
+
+    emoji.textContent =
+        data.emoji;
+
+    title.textContent =
+        data.title;
+
+    text.textContent =
+        data.text;
+
+
+    /* RESET IMAGE */
+
+    image.onload=null;
+
+    image.onerror=null;
+
+    image.style.display="none";
+
+    image.removeAttribute("src");
+
+
+    /* RESET VIDEO */
+
+    video.onloadeddata=null;
+
+    video.onerror=null;
+
+    video.pause();
+
+    video.style.display="none";
+
+    video.removeAttribute("src");
+
+    video.load();
+
+
+    /* LOADING */
+
+    loading.style.display="flex";
+
+    loading.innerHTML =
+        data.emoji;
+
+
+    /*
+       EXACT PATH:
+       ./image/filename
+    */
+
+    const path =
+        "./image/" + data.file;
+
+
+    console.log(
+        "Opening:",
+        path
+    );
+
+
+    /* IMAGE */
+
+    if(data.type==="image"){
+
+        image.onload=function(){
+
+            loading.style.display="none";
+
+            image.style.display="block";
+
+        };
+
+
+        image.onerror=function(){
+
+            console.error(
+                "Image not found:",
+                path
+            );
+
+            loading.innerHTML =
+                "📷<br>" +
+                "<span style='font-size:16px'>" +
+                "Photo load nahi hui" +
+                "</span>";
+
+        };
+
+
+        image.src =
+            path;
+
+    }
+
+
+    /* VIDEO */
+
+    if(data.type==="video"){
+
+        video.onloadeddata=function(){
+
+            loading.style.display="none";
+
+            video.style.display="block";
+
+            video.play().catch(function(){});
+
+        };
+
+
+        video.onerror=function(){
+
+            console.error(
+                "Video not found:",
+                path
+            );
+
+            loading.innerHTML =
+                "🎥<br>" +
+                "<span style='font-size:16px'>" +
+                "Video load nahi hui" +
+                "</span>";
+
+        };
+
+
+        video.src =
+            path;
+
+        video.load();
+
+    }
+
+
+    /* MAIN SONG LOW VOLUME */
+
+    const mainSong =
+        document.getElementById("mainSong");
+
+    if(mainSong){
+
+        mainSong.volume=0.20;
+
+    }
+
+
+    /* OPEN MODAL */
+
+    modal.classList.add("active");
+
+
+    /* PLAY SECTION AUDIO */
+
+    playSound(
+        data.sound
+    );
+
+
+    /* EMOJI RAIN */
+
+    createRain(
+        data.rain,
+        type
+    );
+
+
+    /* ANGRY ANIMATION */
+
+    box.classList.remove("angry");
+
+    if(type==="angry"){
+
+        void box.offsetWidth;
+
+        box.classList.add("angry");
+
+    }
+
+}
+
+
+/* =====================================================
+   PLAY SECTION AUDIO
+===================================================== */
+
+function playSound(id){
+
+    const allSounds = [
+
+        "cuteSound",
+        "angrySound",
+        "funnySound",
+        "foodSound",
+        "phoneSound",
+        "togetherSound"
+
+    ];
+
+
+    /* STOP ALL */
+
+    allSounds.forEach(function(soundId){
+
+        const audio =
+            document.getElementById(soundId);
+
+        if(audio){
+
+            audio.pause();
+
+            audio.currentTime=0;
+
+        }
+
+    });
+
+
+    /* PLAY SELECTED */
+
+    const selectedAudio =
+        document.getElementById(id);
+
+
+    if(selectedAudio){
+
+        selectedAudio.currentTime=0;
+
+        selectedAudio.volume=1;
+
+        selectedAudio.play().catch(function(error){
+
+            console.log(
+                "Section audio:",
+                error
+            );
+
+        });
+
+    }
+
+}
+
+
+/* =====================================================
+   CLOSE MOMENT
+===================================================== */
+
+function closeMoment(){
+
+    const modal =
+        document.getElementById("momentModal");
+
+    const video =
+        document.getElementById("modalVideo");
+
+
+    modal.classList.remove("active");
+
+
+    /* STOP VIDEO */
+
+    if(video){
+
+        video.pause();
+
+        video.currentTime=0;
+
+    }
+
+
+    /* STOP SECTION AUDIO */
+
+    const allSounds = [
+
+        "cuteSound",
+        "angrySound",
+        "funnySound",
+        "foodSound",
+        "phoneSound",
+        "togetherSound"
+
+    ];
+
+
+    allSounds.forEach(function(soundId){
+
+        const audio =
+            document.getElementById(soundId);
+
+        if(audio){
+
+            audio.pause();
+
+            audio.currentTime=0;
+
+        }
+
+    });
+
+
+    /* MAIN SONG BACK TO FULL */
+
+    const mainSong =
+        document.getElementById("mainSong");
+
+    if(mainSong){
+
+        mainSong.volume=1;
+
+    }
+
+}
+
+
+/* =====================================================
+   EMOJI RAIN
+===================================================== */
+
+function createRain(
+    emojis,
+    type
+){
+
+    const amount =
+        type==="angry"
+        ?45
+        :30;
+
+
+    for(
+        let i=0;
+        i<amount;
+        i++
+    ){
+
+        const item =
+            document.createElement("div");
+
+
+        item.className =
+            "rain";
+
+
+        item.textContent =
+            emojis[
+                Math.floor(
+                    Math.random() *
+                    emojis.length
+                )
+            ];
+
+
+        item.style.left =
+            Math.random()*100 +
+            "vw";
+
+
+        item.style.setProperty(
+            "--size",
+            (25+Math.random()*35) +
+            "px"
+        );
+
+
+        item.style.setProperty(
+            "--duration",
+            (2.5+Math.random()*2.5) +
+            "s"
+        );
+
+
+        item.style.animationDelay =
+            Math.random()*.5 +
+            "s";
+
+
+        document.body.appendChild(
+            item
+        );
+
+
+        setTimeout(function(){
+
+            item.remove();
+
+        },6000);
+
+    }
+
+}
+
+
+/* =====================================================
+   SCROLL
+===================================================== */
+
+function goMoments(){
+
+    document
+        .getElementById("moments")
+        .scrollIntoView({
+            behavior:"smooth"
+        });
+
+}
+
+
+/* =====================================================
+   FINAL SURPRISE
+===================================================== */
+
+function finalSurprise(){
+
+    const finalModal =
+        document.getElementById("finalModal");
+
+
+    finalModal.classList.add(
+        "active"
+    );
+
+
+    const mainSong =
+        document.getElementById("mainSong");
+
+
+    if(mainSong){
+
+        mainSong.volume=0.20;
+
+    }
+
+
+    playSound(
+        "cuteSound"
+    );
+
+
+    createRain(
+        [
+            "❤️",
+            "🌸",
+            "🎀",
+            "✨",
+            "💗"
+        ],
+        "cute"
+    );
+
+}
+
+
+/* =====================================================
+   CLOSE FINAL
+===================================================== */
+
+function closeFinal(){
+
+    document
+        .getElementById("finalModal")
+        .classList.remove("active");
+
+
+    const cute =
+        document.getElementById("cuteSound");
+
+
+    if(cute){
+
+        cute.pause();
+
+        cute.currentTime=0;
+
+    }
+
+
+    const mainSong =
+        document.getElementById("mainSong");
+
+
+    if(mainSong){
+
+        mainSong.volume=1;
+
+    }
+
+}
+
+
+/* =====================================================
+   OUTSIDE CLICK
+===================================================== */
+
+document
+    .getElementById("momentModal")
+    .addEventListener(
+        "click",
+        function(event){
+
+            if(
+                event.target === this
+            ){
+
+                closeMoment();
+
+            }
+
+        }
+    );
+
+
+document
+    .getElementById("finalModal")
+    .addEventListener(
+        "click",
+        function(event){
+
+            if(
+                event.target === this
+            ){
+
+                closeFinal();
+
+            }
+
+        }
+    );
+
+
+/* =====================================================
+   ESC
+===================================================== */
+
+document.addEventListener(
+    "keydown",
+    function(event){
+
+        if(event.key==="Escape"){
+
+            closeMoment();
+
+            closeFinal();
+
+        }
+
+    }
+);
+
+</script>
+
+</body>
+</html>
